@@ -206,6 +206,8 @@ local-autonomous-data-pipeline-builder/
 
 ### 1. Clone the repository
 
+Clone this repository from [GitHub](https://github.com/seyfe2023/local-autonomous-data-pipeline-builder).
+
 ```bash
 git clone https://github.com/seyfe2023/local-autonomous-data-pipeline-builder.git
 cd local-autonomous-data-pipeline-builder
