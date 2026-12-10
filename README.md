@@ -207,11 +207,11 @@ local-autonomous-data-pipeline-builder/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/seyfe2023/local-autonomous-data-pipeline-builder.git
 cd local-autonomous-data-pipeline-builder
 ```
 
-Replace `YOUR_REPOSITORY_URL` with the repository URL after publishing the project.
+
 
 ### 2. Create and activate a Python environment
 
@@ -361,9 +361,9 @@ This project demonstrates practical experience with:
 
 ---
 
-**Project:** Local Autonomous Data Pipeline Builder
-**Focus:** Data Engineering | AI Engineering | Agentic Workflows
-**Status:** Version 1 – Core functionality implemented
+**Project:** Local Autonomous Data Pipeline Builder  
+**Focus:** Data Engineering | AI Engineering | Agentic Workflows  
+**Status:** Version 1 – Core functionality implemented  
 
 ## Author
 
