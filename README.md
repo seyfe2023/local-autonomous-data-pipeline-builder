@@ -371,7 +371,7 @@ This project demonstrates practical experience with:
 
 Seyfemichael Beraki Araya
 
-Junior Data Engineer | AI & GenAI
+Junior Data & AI Engineer
 
 GitHub: https://github.com/seyfe2023
 
